@@ -47,6 +47,8 @@
                     new Pokemon() { Name = "Eevee", Level = 6, Type = "Water" }
                 };
 
+                PrintPokemonRoster(pokemons2);
+
                 Trainer trainer1 = new Trainer()
                 {
                     Name = "Gigi",
